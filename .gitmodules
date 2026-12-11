@@ -1,0 +1,3 @@
+[submodule "builder/maker"]
+	path = builder/maker
+	url = https://gitlab.archlinux.org/archlinux/packaging/packages/agda.git
