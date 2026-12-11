@@ -1,0 +1,26 @@
+{
+    "name": "app-name",
+    "kind": "aur, core, source, appimage",
+    "mode": "make, pack, sync",
+    "desc": "app description",
+    "repo": "githubuser/githubrepo",
+    "publish": {
+        "group": "extra",
+        "rename": "rename-app",
+        "distro": "ravens",
+        "enabled": true,
+        "hosting": "self"
+    },
+    "patched": {
+        "config/example-1.conf": "/usr/share/example/conf-1.conf",
+        "config/example-2.conf": "/usr/share/example/conf-2.conf"
+    },
+    "configs": {
+        "config/example-1.conf": "/usr/share/example/conf-1.conf",
+        "config/example-2.conf": "/usr/share/example/conf-2.conf"
+    },
+    "assets": {
+        "assets/example-1.png": "/usr/share/background/example-1.png",
+        "assets/example-2.png": "/usr/share/background/example-2.png"
+    }
+}

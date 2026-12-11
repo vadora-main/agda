@@ -1,0 +1,13 @@
+name: Taks Initiator
+
+on:
+  workflow_dispatch:
+    inputs:
+      org_name:
+        description: "Input Organization Name"
+        required: false
+        type: string
+
+jobs:
+  build-site:
+    runs-on: ubuntu-latest
